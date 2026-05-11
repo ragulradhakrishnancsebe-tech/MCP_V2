@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+fastmcp
+langchain
+langgraph
+langchain-core
+langchain-groq
+langchain-mcp-adapters
+python-dotenv
+sse-starlette
+tavily-python
